@@ -1,9 +1,9 @@
 {
     "metadata": {
         "schemaVersion": "2.2.0",
-        "commitDate": "2026-11-12T15:41:40Z",
-        "commitSha": "6ccc67474a7817829002c327848af92e8102d782",
-        "timestamp": "2026-11-12T16:52:16.519Z"
+        "commitDate": "2026-12-02T18:22:25Z",
+        "commitSha": "8aec8c43043867541ae4fe545a2a82cbe0815e38",
+        "timestamp": "2026-12-03T10:20:25.928Z"
     },
     "versions": [
         {
@@ -9416,6 +9416,18 @@
             },
             "electronVersion": "43.8.9",
             "chromeVersion": "150.0.7871.250"
+        },
+        {
+            "version": "1.16.0",
+            "minInstallerVersion": "1.5.8",
+            "minRunnableInstallerVersion": "1.1.9",
+            "maxInstallerVersion": "1.15.1",
+            "isBeta": true,
+            "changelogUrl": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
+            "downloads": {
+                "asar": "https://releases.obsidian.md/release/obsidian-1.16.0.asar.gz"
+            },
+            "installers": {}
         }
     ]
 }
