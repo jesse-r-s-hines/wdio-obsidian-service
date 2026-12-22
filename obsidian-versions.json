@@ -1,9 +1,9 @@
 {
     "metadata": {
         "schemaVersion": "2.2.0",
-        "commitDate": "2026-12-09T18:45:36Z",
-        "commitSha": "e23e2b7ecd2a4bef89f71e3fac960d1e960b0db1",
-        "timestamp": "2026-12-09T23:31:09.011Z"
+        "commitDate": "2026-12-21T18:16:45Z",
+        "commitSha": "2641e1dd33cf599c70fde8adb6679a62f399a1c9",
+        "timestamp": "2026-12-22T06:49:18.570Z"
     },
     "versions": [
         {
@@ -9438,6 +9438,18 @@
             "changelogUrl": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
             "downloads": {
                 "asar": "https://releases.obsidian.md/release/obsidian-1.16.1.asar.gz"
+            },
+            "installers": {}
+        },
+        {
+            "version": "1.16.2",
+            "minInstallerVersion": "1.5.8",
+            "minRunnableInstallerVersion": "1.1.9",
+            "maxInstallerVersion": "1.15.1",
+            "isBeta": true,
+            "changelogUrl": "https://obsidian.md/changelog/2026-12-21-desktop-v1.16.2/",
+            "downloads": {
+                "asar": "https://releases.obsidian.md/release/obsidian-1.16.2.asar.gz"
             },
             "installers": {}
         }
