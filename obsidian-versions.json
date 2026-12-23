@@ -1,9 +1,9 @@
 {
     "metadata": {
         "schemaVersion": "2.2.0",
-        "commitDate": "2026-12-21T18:16:45Z",
-        "commitSha": "2641e1dd33cf599c70fde8adb6679a62f399a1c9",
-        "timestamp": "2026-12-22T06:49:18.570Z"
+        "commitDate": "2026-12-22T21:52:27Z",
+        "commitSha": "83418170eb61197cd5184f54be6b46657cc6b2c5",
+        "timestamp": "2026-12-23T06:08:29.512Z"
     },
     "versions": [
         {
@@ -9445,13 +9445,74 @@
             "version": "1.16.2",
             "minInstallerVersion": "1.5.8",
             "minRunnableInstallerVersion": "1.1.9",
-            "maxInstallerVersion": "1.15.1",
-            "isBeta": true,
+            "maxInstallerVersion": "1.16.2",
+            "isBeta": false,
+            "gitHubRelease": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2",
             "changelogUrl": "https://obsidian.md/changelog/2026-12-21-desktop-v1.16.2/",
             "downloads": {
-                "asar": "https://releases.obsidian.md/release/obsidian-1.16.2.asar.gz"
+                "asar": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian-1.16.2.asar.gz",
+                "appImage": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.AppImage",
+                "appImageArm": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2-arm64.AppImage",
+                "tar": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian-1.16.2.tar.gz",
+                "tarArm": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/obsidian-1.16.2-arm64.tar.gz",
+                "dmg": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.dmg",
+                "exe": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.exe",
+                "apk": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.apk"
             },
-            "installers": {}
+            "installers": {
+                "appImage": {
+                    "digest": "sha256:f864abc0c82497b1487ba764f1b5332beb1673cd37ceb76c948f4d71fc73b8b5",
+                    "electron": "45.3.4",
+                    "chrome": "156.0.8078.100",
+                    "platforms": [
+                        "linux-x64"
+                    ]
+                },
+                "appImageArm": {
+                    "digest": "sha256:c51b0cc379c66987be663c8fd0e6bb6a7555cabe9051f290dc7a6b2e2cf5975d",
+                    "electron": "45.3.4",
+                    "chrome": "156.0.8078.100",
+                    "platforms": [
+                        "linux-arm64"
+                    ]
+                },
+                "tar": {
+                    "digest": "sha256:22c9fb2747ce7c960e030087cc3d6fc2a1e4402a09fdb82ec131485a348527bd",
+                    "electron": "45.3.4",
+                    "chrome": "156.0.8078.100",
+                    "platforms": [
+                        "linux-x64"
+                    ]
+                },
+                "tarArm": {
+                    "digest": "sha256:d70c630c179119f6f8916e6bdd3ea419cadf2d910fe1d4f0626be74d32bae0b8",
+                    "electron": "45.3.4",
+                    "chrome": "156.0.8078.100",
+                    "platforms": [
+                        "linux-arm64"
+                    ]
+                },
+                "dmg": {
+                    "digest": "sha256:fbe15c03e21526a54c8a770de4abbb3fa8b9771bdb8db5a6084c6b0ec50ec81c",
+                    "electron": "45.3.4",
+                    "chrome": "156.0.8078.100",
+                    "platforms": [
+                        "darwin-arm64",
+                        "darwin-x64"
+                    ]
+                },
+                "exe": {
+                    "digest": "sha256:7091e2cbb364120d9a217a63c9eb95e09998d19cd888d1a5dced8b6f461d7f4c",
+                    "electron": "45.3.4",
+                    "chrome": "156.0.8078.100",
+                    "platforms": [
+                        "win32-arm64",
+                        "win32-x64"
+                    ]
+                }
+            },
+            "electronVersion": "45.3.4",
+            "chromeVersion": "156.0.8078.100"
         }
     ]
 }
